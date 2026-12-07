@@ -1,18 +1,11 @@
 {
   "notified": {
-    "03364": {
-      "list_date": "2026/12/07",
-      "name": "袁记食品",
-      "notified_at": "2026-12-05T16:35:04+08:00",
+    "02437": {
+      "list_date": "2026/12/15",
+      "name": "坦博尔",
+      "notified_at": "2026-12-07T17:09:31+08:00",
       "recommendation": "WATCH",
       "score": 0
-    },
-    "03707": {
-      "list_date": "2026/12/07",
-      "name": "贝斯特材",
-      "notified_at": "2026-12-05T16:35:08+08:00",
-      "recommendation": "WATCH",
-      "score": 1
     }
   }
 }

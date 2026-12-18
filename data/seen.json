@@ -1,3 +1,18 @@
 {
-  "notified": {}
+  "notified": {
+    "03917": {
+      "list_date": "2026/12/29",
+      "name": "昆仑新材",
+      "notified_at": "2026-12-18T13:59:39+08:00",
+      "recommendation": "WATCH",
+      "score": 2
+    },
+    "09875": {
+      "list_date": "2026/12/29",
+      "name": "瑶芯微",
+      "notified_at": "2026-12-18T13:59:43+08:00",
+      "recommendation": "BUY_ONE_LOT",
+      "score": 5
+    }
+  }
 }
